@@ -6,6 +6,7 @@ const portfolioData = {
   projects: [
     {
       title: "NewWorld",
+      group: "personal",
       category: "대표 프로젝트 · PERSONAL PROJECT · UNITY 3D",
       description: "블록을 설치하고 편집하며 자신만의 3D 공간을 자유롭게 구성하는 월드 제작 프로젝트입니다.",
       tags: ["Unity", "C#", "Chunk", "Shader", "ScriptableObject", "JSON"],
@@ -16,6 +17,7 @@ const portfolioData = {
     },
     {
       title: "Farmfluencer · 팜플루언서",
+      group: "team",
       category: "5인 팀 프로젝트 · UNITY 2D",
       description: "농사와 방송을 결합한 2D 생활 시뮬레이션 RPG. 농사·낚시·NPC·상점·제작·사운드 등 게임 시스템 개발에 참여했습니다.",
       tags: ["Unity", "C#", "2D RPG", "Excel", "Team Project"],
@@ -23,6 +25,17 @@ const portfolioData = {
       page: "projects/farmfluencer.html",
       github: "https://github.com/Yun-Jiyeol/Become_Celebrity_on_Farm",
       demo: "https://yunjiyeol.itch.io/farm"
+    },
+    {
+      title: "Spartan XXVII: Fires of Rtan",
+      group: "team",
+      category: "5인 팀 프로젝트 · UNITY 3D TPS",
+      description: "FSM 기반 몬스터 AI, 시야·Raycast 탐지, AI Navigation, 보스 부위별 OBB 충돌과 탄환 오브젝트 풀링을 구현했습니다.",
+      tags: ["Unity", "C#", "FSM", "AI Navigation", "OBB", "Pooling"],
+      image: "assets/projects/spartan-cover.webp",
+      page: "projects/spartan-xxvii.html",
+      github: "https://github.com/fishking9112/UnityMaster_Team17",
+      demo: "https://youtu.be/uby08K4Ww8U"
     }
   ],
   // 각 분야별 요약과 상세 경험. 상세 내용은 카드 클릭 시 펼쳐집니다.
@@ -33,6 +46,7 @@ const portfolioData = {
       points: [
         "Unity와 C# 기반 2D·3D 개인 및 팀 게임 프로젝트 개발",
         "몬스터의 추적·공격·대기 상태 기반 AI 로직 구현",
+        "FSM·AI Navigation 및 거리·시야각·Raycast를 결합한 몬스터 탐지 구현",
         "상황별 Sprite 변경 및 오브젝트 상태 제어",
         "Raycast, 2D Collider, Trigger를 활용한 상호작용 처리",
         "OBB 기반 충돌 판정 로직 구현 및 최적화",
@@ -75,7 +89,8 @@ const portfolioData = {
       points: [
         "Object Pooling을 활용한 오브젝트 재사용 및 생성·제거 비용 최적화",
         "Chunk 시스템을 활용한 월드·오브젝트 로딩 관리",
-        "불필요한 충돌 판정 연산 감소 및 처리 최적화"
+        "불필요한 충돌 판정 연산 감소 및 처리 최적화",
+        "Enemy·Bullet 오브젝트 풀링 및 반복 파티클 생성 방지 경험"
       ]
     },
     {

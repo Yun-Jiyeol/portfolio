@@ -74,3 +74,34 @@
 
 /* v19: Farmfluencer screenshots */
 .farm-cover img{width:100%;height:auto;display:block;object-fit:contain;image-rendering:auto}
+
+/* v20: Separate project categories while preserving original cards. */
+.project-groups{display:flex;flex-direction:column;gap:72px}
+.project-group{min-width:0}
+.project-group + .project-group{border-top:1px solid var(--border);padding-top:60px}
+.project-group-heading{margin-bottom:25px}
+.project-group-label{display:block;color:var(--accent);font-size:.75rem;letter-spacing:.15em;font-weight:800}
+.project-group-heading h3{font-size:clamp(1.4rem,2.5vw,1.95rem);line-height:1.35;margin:8px 0 6px;letter-spacing:-.035em}
+.project-group-heading p{color:var(--muted);margin:0;font-size:.95rem}
+@media(max-width:750px){.project-groups{gap:52px}.project-group + .project-group{padding-top:42px}}
+
+/* v21: Spartan XXVII image placeholders, matching existing detail design. */
+.spartan-title{font-size:clamp(2.6rem,5.6vw,5.6rem)!important;overflow-wrap:anywhere;line-height:1.12!important}
+.spartan-title small{display:block;font-size:.43em;font-weight:700;letter-spacing:-.035em;margin-top:13px;color:#b2cee9}
+.spartan-cover-slot{min-height:clamp(235px,34vw,425px);margin:18px 0 54px;border:1px dashed #507394;border-radius:17px;background:linear-gradient(145deg,#16283d,#0e1422);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;text-align:center;padding:30px}
+.spartan-cover-symbol{font-size:3.2rem;line-height:1;color:#7295b8}
+.spartan-cover-slot strong{font-size:1.22rem;color:#c9dbee}
+.spartan-cover-slot>span{color:#8ca6bd;font-size:.88rem}
+.spartan-image-placeholder{min-height:220px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;text-align:center;margin:23px 0 0;padding:25px;border:1px dashed #425b78;border-radius:14px;background:#111c2b}
+.spartan-image-symbol{font-size:2.4rem;color:#658bad;line-height:1.1}
+.spartan-image-placeholder strong{color:#bdcee0;font-size:.94rem}
+.spartan-image-placeholder span{font-size:.84rem;color:#8ca5bc}
+@media(max-width:470px){.spartan-title{font-size:2.42rem!important}.spartan-image-placeholder{min-height:180px}.spartan-cover-slot{margin-bottom:36px}}
+
+/* v22 Spartan project screenshots and GIFs */
+.spartan-cover-image{margin:18px 0 54px;border-radius:17px;overflow:hidden;background:#0e1422;border:1px solid #263c54}
+.spartan-cover-image img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain}
+.spartan-feature-image{margin:23px 0 0;border:1px solid #354b62;border-radius:14px;overflow:hidden;background:#101b29;text-align:center}
+.spartan-feature-image img{display:block;max-width:100%;width:auto;height:auto;max-height:490px;margin:auto;object-fit:contain}
+.spartan-cover-image figcaption,.spartan-feature-image figcaption{padding:11px 14px;font-size:.82rem;color:#a8bad0;background:#111a28}
+@media(max-width:470px){.spartan-cover-image{margin-bottom:36px}.spartan-feature-image img{max-height:none}}

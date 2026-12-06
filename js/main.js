@@ -1,5 +1,6 @@
 const data = portfolioData;
-const projectGrid = document.getElementById('project-grid');
+const personalProjectGrid = document.getElementById('personal-project-grid');
+const teamProjectGrid = document.getElementById('team-project-grid');
 const skillsGrid = document.getElementById('skills-grid');
 const contactLinks = document.getElementById('contact-links');
 
@@ -39,7 +40,8 @@ for (const project of data.projects) {
   }
   body.append(links);
   card.append(media, body);
-  projectGrid.append(card);
+  const container = project.group === 'team' ? teamProjectGrid : personalProjectGrid;
+  container.append(card);
 }
 for (const skill of data.skills) {
   const card = el('details', 'skill-box');
