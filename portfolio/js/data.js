@@ -1,0 +1,91 @@
+// 이 파일의 값만 바꾸면 프로젝트, 기술, 연락처가 페이지에 반영됩니다.
+const portfolioData = {
+  name: "Game Developer",
+  github: "", // 예: "https://github.com/your-id"
+  email: "",  // 예: "hello@example.com"
+  projects: [
+    {
+      title: "NewWorld",
+      category: "대표 프로젝트 · PERSONAL PROJECT · UNITY 3D",
+      description: "블록을 설치하고 편집하며 자신만의 3D 공간을 자유롭게 구성하는 월드 제작 프로젝트입니다.",
+      tags: ["Unity", "C#", "Chunk", "Shader", "ScriptableObject", "JSON"],
+      image: "assets/projects/newworld.png",
+      page: "projects/newworld.html",
+      github: "https://github.com/Yun-Jiyeol/NewWorld",
+      demo: ""
+    }
+  ],
+  // 각 분야별 요약과 상세 경험. 상세 내용은 카드 클릭 시 펼쳐집니다.
+  skills: [
+    {
+      title: "Game Development", icon: "🎮",
+      detail: "Unity · C# · 2D/3D · AI · Raycast · Physics",
+      points: [
+        "Unity와 C# 기반 2D·3D 개인 및 팀 게임 프로젝트 개발",
+        "몬스터의 추적·공격·대기 상태 기반 AI 로직 구현",
+        "상황별 Sprite 변경 및 오브젝트 상태 제어",
+        "Raycast, 2D Collider, Trigger를 활용한 상호작용 처리",
+        "OBB 기반 충돌 판정 로직 구현 및 최적화",
+        "씬 전환 및 게임 진행 흐름 관리",
+        "AudioSource 기반 BGM·효과음 및 볼륨 관리"
+      ]
+    },
+    {
+      title: "UI & Animation", icon: "✨",
+      detail: "Unity UI · TextMeshPro · DOTween · Bone Animation",
+      points: [
+        "메뉴·설정·상태창·HUD 등 Unity UI 제작",
+        "InputField·Button 등 UI 이벤트 및 사용자 입력 처리",
+        "TextMeshPro 기반 대사·로그·타이핑 연출 구현",
+        "DOTween을 활용한 UI 전환 및 애니메이션",
+        "Coroutine을 활용한 단계별 비동기 연출",
+        "Bone Animation을 활용한 2D 캐릭터·오브젝트 애니메이션",
+        "Camera Shader 및 Viewport 기반 화면 연출",
+        "씬 전환 로딩 화면 및 진행 상태 UI 구현"
+      ]
+    },
+    {
+      title: "Data & Architecture", icon: "🗂️",
+      detail: "ScriptableObject · Singleton · JSON · CSV · Excel",
+      points: [
+        "Singleton / Manager 패턴을 활용한 게임 시스템 관리",
+        "ScriptableObject 기반 데이터 구조 설계",
+        "JSON·CSV·Excel을 활용한 게임 및 설정 데이터 관리",
+        "게임 설정 저장·불러오기 및 로컬 파일 데이터 처리",
+        "오브젝트 활성화·비활성화 및 상태 관리 로직 구현"
+      ]
+    },
+    {
+      title: "Optimization", icon: "⚡",
+      detail: "Object Pooling · Chunk · Collision Optimization",
+      points: [
+        "Object Pooling을 활용한 오브젝트 재사용 및 생성·제거 비용 최적화",
+        "Chunk 시스템을 활용한 월드·오브젝트 로딩 관리",
+        "불필요한 충돌 판정 연산 감소 및 처리 최적화"
+      ]
+    },
+    {
+      title: "Server & Web", icon: "🌐",
+      detail: "Node.js · OAuth · API · HTML / CSS / JavaScript",
+      points: [
+        "Node.js를 활용한 치지직 API 연동용 OAuth 로컬 서버 구현",
+        "Unity와 외부 로컬 서버 간 데이터 연동 경험",
+        "HTML·CSS·JavaScript 기반 웹 미니게임 개발 및 학습"
+      ]
+    },
+    {
+      title: "Tools & Collaboration", icon: "🛠️",
+      detail: "Git · Visual Studio · Figma · GIMP 2 · ChatGPT",
+      points: [
+        "Git / GitHub 기반 팀 프로젝트 버전 관리",
+        "Visual Studio를 활용한 C# 코드 작성 및 디버깅",
+        "Figma 기반 팀 기획 공유 및 브레인스토밍",
+        "GIMP 2를 활용한 게임 이미지·UI 리소스 제작 및 편집",
+        "ChatGPT를 활용한 코드 작성 보조·디버깅·기술 학습",
+        "Unity Package Manager 및 Asset Store·itch.io 에셋 활용",
+        "VTube Studio 기반 Live2D 모델 설정 및 운용",
+        "다양한 장르의 게임 플레이·영상 콘텐츠 분석"
+      ]
+    }
+  ]
+};

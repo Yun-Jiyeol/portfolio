@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Unity / C# 게임 개발 포트폴리오" />
+  <title>Game Developer | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">PORTFOLIO<span>.</span></a>
+    <nav aria-label="메인 메뉴">
+      <a href="#about">소개</a>
+      <a href="#projects">프로젝트</a>
+      <a href="#skills">기술</a>
+      <a href="#contact">연락처</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">UNITY · C# · GAME DEVELOPMENT</p>
+        <h1>한 걸음씩 천천히,<br /><em>꾸준히 성장하는</em><br />개발자</h1>
+        <p class="hero-desc">Unity와 C#으로 게임을 개발하며,<br />AI를 활용해 개발 효율을 높이고 새로운 기술을 꾸준히 배워갑니다.</p>
+        <div class="actions"><a class="btn primary" href="#projects">프로젝트 보기 <span aria-hidden="true">↗</span></a><a class="btn secondary" href="#contact">연락처</a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-tile tile-one">C#</div><div class="hero-tile tile-two">Unity</div><div class="hero-tile tile-three">GAME</div></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><span>01 / ABOUT</span><h2>소개</h2></div>
+      <div class="about-grid">
+        <p class="lead">다양한 장르의 게임을 경험하고 이해하며,<br /><strong>그 속에서 얻은 아이디어와 배움을</strong> 실제 게임 개발로 이어갑니다.</p>
+        <div class="prose about-description">
+          <p>Unity와 C#을 기반으로 2D 및 3D 게임 개발을 공부하며, 개인 프로젝트와 팀 프로젝트를 통해 다양한 개발 경험을 쌓아왔습니다. 아직 정식 출시까지 이어진 게임은 없지만, 여러 프로젝트를 진행하면서 게임의 기본 구조를 이해하고, 시스템 설계부터 기능 구현, 오류 해결, 최적화에 이르기까지 게임 개발에 필요한 다양한 과정을 경험했습니다.</p>
+          <p>프로젝트를 진행하는 과정에서는 단순히 기능을 구현하는 것에 그치지 않고, 각 시스템이 어떤 방식으로 동작하며 서로 어떻게 연결되는지 이해하려고 노력했습니다. 또한 ChatGPT와 같은 AI 도구를 개발 과정에 활용하면서 기존에 알지 못했던 기술과 구현 방법을 배우고, 코드 구조와 최적화 방식을 검토하며 개발 역량을 넓혀왔습니다. AI를 통해 얻은 정보를 실제 프로젝트에 적용하고, 그 결과를 확인하는 과정을 반복하며 새로운 기술을 익히고 있습니다.</p>
+          <p>게임 개발은 프로그래밍뿐만 아니라 디자인, 사운드, 데이터 관리, 서버 등 여러 분야가 서로 연결되어 있다고 생각합니다. 그렇기 때문에 Unity와 C# 개발을 중심으로 학습하면서도 GIMP를 활용한 이미지 리소스 제작 및 편집, 사운드 관련 기능 구현, Node.js를 활용한 외부 서비스 연동 등 다양한 분야를 함께 공부했습니다. 이러한 경험을 바탕으로 개인 프로젝트에서 필요한 기능을 직접 구현하거나 외부 리소스를 활용하는 방법을 익혀왔습니다.</p>
+          <p>저는 아직 배워야 할 것이 많은 개발자이지만, 새로운 기술을 접하고 직접 활용해 보는 과정을 중요하게 생각합니다. 앞으로도 다양한 장르의 게임을 경험하고 분석하며 얻은 아이디어를 개발에 연결하고, 하루하루 조금씩이라도 꾸준히 배우면서 제가 구상한 게임을 완성할 수 있는 개발자로 성장하고자 합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><span>02 / SELECTED WORK</span><h2>프로젝트</h2><p>직접 개발한 프로젝트와 주요 구현 경험을 소개합니다.</p></div>
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><span>03 / SKILLS &amp; TOOLS</span><h2>기술 및 도구</h2><p>주요 기술을 분야별로 정리했습니다. 각 카드를 선택하면 구체적인 구현·활용 경험을 확인할 수 있습니다.</p></div>
+      <div id="skills-grid" class="skills-grid"></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><span>04 / CONTACT</span><h2>연락처</h2></div>
+      <p>프로젝트와 개발 경험에 관한 이야기를 나누고 싶습니다.</p>
+      <div id="contact-links" class="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span id="footer-name">Game Developer Portfolio</span><span>Built with HTML · CSS · JavaScript</span></footer>
+</body>
+</html>
