@@ -59,3 +59,18 @@
 .case-info>div>span{font-size:.8rem;color:var(--accent);font-weight:750;white-space:nowrap}
 .case-info p{margin:0;color:#c4ccdb;font-size:.89rem;line-height:1.75;word-break:keep-all}
 @media(max-width:470px){.case-card{padding:19px}.case-info>div{grid-template-columns:1fr;gap:4px}}
+
+/* v18: Farmfluencer project detail */
+.farm-title{font-size:clamp(2.8rem,6.4vw,6.5rem)!important;overflow-wrap:anywhere}
+.farm-cover-art{min-height:clamp(250px,35vw,415px);background:radial-gradient(circle at 75% 20%,#43594a 0,transparent 44%),linear-gradient(130deg,#233d34,#151e2a 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+.farm-cover-art>span{font-size:.78rem;letter-spacing:.17em;color:#b4dfca;font-weight:800}
+.farm-cover-art strong{font-size:clamp(2.2rem,6vw,5.4rem);line-height:1.4;letter-spacing:-.055em}
+.farm-cover-art p{color:#b9c8ca;font-size:.94rem}
+.feature-placeholder{display:flex;align-items:center;gap:18px;margin:20px 0 4px;padding:20px;border:1px dashed #42546b;border-radius:13px;background:#111a29}
+.feature-placeholder-icon{font-size:2.1rem;color:#779bbb;line-height:1}
+.feature-placeholder strong{color:#b6cde5;font-size:.9rem}
+.feature-placeholder p{font-size:.78rem!important;color:#97a8bd!important;margin:4px 0 0!important}
+@media(max-width:470px){.farm-title{font-size:2.55rem!important}.feature-placeholder{gap:12px;padding:17px}}
+
+/* v19: Farmfluencer screenshots */
+.farm-cover img{width:100%;height:auto;display:block;object-fit:contain;image-rendering:auto}

@@ -13,6 +13,16 @@ const portfolioData = {
       page: "projects/newworld.html",
       github: "https://github.com/Yun-Jiyeol/NewWorld",
       demo: ""
+    },
+    {
+      title: "Farmfluencer · 팜플루언서",
+      category: "5인 팀 프로젝트 · UNITY 2D",
+      description: "농사와 방송을 결합한 2D 생활 시뮬레이션 RPG. 농사·낚시·NPC·상점·제작·사운드 등 게임 시스템 개발에 참여했습니다.",
+      tags: ["Unity", "C#", "2D RPG", "Excel", "Team Project"],
+      image: "assets/projects/farmfluencer-cover.webp",
+      page: "projects/farmfluencer.html",
+      github: "https://github.com/Yun-Jiyeol/Become_Celebrity_on_Farm",
+      demo: "https://yunjiyeol.itch.io/farm"
     }
   ],
   // 각 분야별 요약과 상세 경험. 상세 내용은 카드 클릭 시 펼쳐집니다.
@@ -27,7 +37,9 @@ const portfolioData = {
         "Raycast, 2D Collider, Trigger를 활용한 상호작용 처리",
         "OBB 기반 충돌 판정 로직 구현 및 최적화",
         "씬 전환 및 게임 진행 흐름 관리",
-        "AudioSource 기반 BGM·효과음 및 볼륨 관리"
+        "AudioSource 기반 BGM·효과음 및 볼륨 관리",
+        "성장 단계·계절에 따른 작물 및 나무 상태 전환, 농사·낚시·제작 시스템 구현",
+        "NPC 대화 및 계절별 상점 구매·판매 시스템 구현"
       ]
     },
     {
@@ -38,6 +50,7 @@ const portfolioData = {
         "InputField·Button 등 UI 이벤트 및 사용자 입력 처리",
         "TextMeshPro 기반 대사·로그·타이핑 연출 구현",
         "DOTween을 활용한 UI 전환 및 애니메이션",
+        "AudioManager 기반 상황별 효과음 및 거리별 사운드 제어",
         "Coroutine을 활용한 단계별 비동기 연출",
         "Bone Animation을 활용한 2D 캐릭터·오브젝트 애니메이션",
         "Camera Shader 및 Viewport 기반 화면 연출",
@@ -51,6 +64,7 @@ const portfolioData = {
         "Singleton / Manager 패턴을 활용한 게임 시스템 관리",
         "ScriptableObject 기반 데이터 구조 설계",
         "JSON·CSV·Excel을 활용한 게임 및 설정 데이터 관리",
+        "Excel → JSON → ScriptableObject 데이터 변환 및 아이템 ID 기반 조회",
         "게임 설정 저장·불러오기 및 로컬 파일 데이터 처리",
         "오브젝트 활성화·비활성화 및 상태 관리 로직 구현"
       ]
