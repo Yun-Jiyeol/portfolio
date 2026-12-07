@@ -36,6 +36,28 @@ const portfolioData = {
       page: "projects/spartan-xxvii.html",
       github: "https://github.com/fishking9112/UnityMaster_Team17",
       demo: "https://youtu.be/uby08K4Ww8U"
+    },
+    {
+      title: "궁수의 전설",
+      group: "team",
+      category: "5인 팀 프로젝트 · UNITY 2D",
+      description: "시작 화면·로비·상점·인벤토리·스테이지 선택 UI를 제작하고, 애니메이션과 바람·보스 기믹 작업에 참여했습니다.",
+      tags: ["Unity", "C#", "UI", "Animation", "Team Project"],
+      image: "assets/projects/archero-cover.webp",
+      page: "projects/archero.html",
+      github: "https://github.com/25maru/Archero",
+      demo: "https://www.youtube.com/watch?v=ApbGSVOhZLc"
+    },
+    {
+      title: "TextRPG",
+      group: "team",
+      category: "5인 팀 프로젝트 · C# 콘솔 RPG",
+      description: "C#으로 만든 텍스트 RPG. 몬스터·전투·스테이지, 플레이어 스탯, 인벤토리·상점·장비와 게임 저장·불러오기 시스템을 개발했습니다.",
+      tags: ["C#", "Console", "RPG", "Battle", "Save / Load"],
+      image: "assets/projects/textrpg-cover.webp",
+      page: "projects/textrpg.html",
+      github: "https://github.com/Yun-Jiyeol/14_TextRPG",
+      demo: ""
     }
   ],
   // 각 분야별 요약과 상세 경험. 상세 내용은 카드 클릭 시 펼쳐집니다.

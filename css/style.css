@@ -105,3 +105,40 @@
 .spartan-feature-image img{display:block;max-width:100%;width:auto;height:auto;max-height:490px;margin:auto;object-fit:contain}
 .spartan-cover-image figcaption,.spartan-feature-image figcaption{padding:11px 14px;font-size:.82rem;color:#a8bad0;background:#111a28}
 @media(max-width:470px){.spartan-cover-image{margin-bottom:36px}.spartan-feature-image img{max-height:none}}
+
+
+/* v23: Archero project page — image slots await real screenshots */
+.archero-title{font-size:clamp(2.7rem,6.3vw,6rem)!important;overflow-wrap:anywhere}
+.archero-title small{display:block;font-size:.37em;font-weight:700;color:#b2cee9;letter-spacing:-.025em;margin-top:14px}
+.archero-cover-placeholder,.archero-image-placeholder{border:1px dashed #4a6785;border-radius:15px;background:linear-gradient(130deg,#15263b,#0d1523);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:28px}
+.archero-cover-placeholder{margin:18px 0 54px;min-height:clamp(230px,32vw,400px)}
+.archero-image-placeholder{margin:22px 0 4px;min-height:215px}
+.archero-placeholder-symbol{font-size:3rem;line-height:1;color:#7d9ebc}
+.archero-cover-placeholder strong,.archero-image-placeholder strong{color:#c6d9ec;font-size:1.02rem}
+.archero-cover-placeholder span,.archero-image-placeholder span{color:#90a9c1;font-size:.84rem}
+#more .detail-links:has(a:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:750px){#more .detail-links:has(a:nth-child(3)){grid-template-columns:1fr}.archero-cover-placeholder{margin-bottom:36px}}
+@media(max-width:470px){.archero-title{font-size:2.8rem!important}.archero-image-placeholder{min-height:175px}}
+
+/* v24: Archero actual screenshots */
+.archero-cover-image{margin:18px 0 54px;border:1px solid #354b62;border-radius:16px;overflow:hidden;background:#0e1422}
+.archero-cover-image img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;object-fit:contain;margin:auto}
+.archero-feature-image{margin:22px 0 4px;border:1px solid #354b62;border-radius:14px;overflow:hidden;background:#111a28;text-align:center}
+.archero-feature-image img{display:block;max-width:100%;width:auto;max-height:540px;height:auto;object-fit:contain;margin:auto}
+.archero-cover-image figcaption,.archero-feature-image figcaption{padding:10px 14px;color:#a8bad0;font-size:.82rem;background:#111a28}
+@media(max-width:750px){.archero-cover-image{margin-bottom:36px}}
+
+/* v25: TextRPG project placeholders */
+.textrpg-title{font-size:clamp(3.2rem,7.1vw,6.7rem)!important;overflow-wrap:anywhere}
+.textrpg-cover-placeholder{margin:18px 0 54px;min-height:clamp(240px,32vw,405px);border:1px dashed #455d77;border-radius:16px;background:linear-gradient(135deg,#192941,#0d1524);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:28px}
+.textrpg-cover-icon{font:700 3rem/1 monospace;color:#83a8d2}.textrpg-cover-placeholder strong{font:800 clamp(2rem,5vw,4rem)/1.3 monospace;color:#d7e5f5;letter-spacing:.04em}
+.textrpg-cover-placeholder>span{color:#9bb6cf;font-size:.91rem}.textrpg-cover-placeholder figcaption{margin-top:10px;color:#91a1b4;font-size:.8rem}
+.textrpg-feature-placeholder{margin:21px 0 3px;min-height:180px;border-radius:13px;border:1px dashed #445978;background:#111a29;display:flex;flex-direction:column;gap:9px;align-items:center;justify-content:center;text-align:center;padding:22px}
+.textrpg-feature-placeholder .textrpg-image-icon{font-size:2.1rem;color:#7397ba}.textrpg-feature-placeholder strong{color:#bbd3e9;font-size:.93rem}.textrpg-feature-placeholder span{color:#8eabc4;font-size:.8rem}
+@media(max-width:470px){.textrpg-title{font-size:3rem!important}.textrpg-cover-placeholder{margin-bottom:36px}.textrpg-feature-placeholder{min-height:145px}}
+
+/* v26: TextRPG single original screenshot, no feature image placeholders */
+.textrpg-cover-image{margin:18px auto 54px;max-width:760px;border:1px solid #344760;border-radius:16px;overflow:hidden;background:#0c0e13;text-align:center}
+.textrpg-cover-image img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;margin:24px auto;object-fit:contain}
+.textrpg-cover-image figcaption{padding:12px 18px;background:#111a28;color:#a8bad0;font-size:.82rem}
+@media(max-width:750px){.textrpg-cover-image{margin-bottom:36px}}
