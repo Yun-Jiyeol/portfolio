@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="트리컬 리바이브를 참고한 Unity 2D 캐릭터 상호작용 팬 프로젝트. 표정 변경, 마우스 클릭 반응, Bone Animation 기반 볼 꼬집기 구현 기록."/>
+<title>트리컬 리바이브 팬 프로젝트 · 프로젝트 상세 | Portfolio</title>
+<link rel="stylesheet" href="../css/style.css"/></head>
+<body>
+<header class="site-header"><a class="brand" href="../index.html">PORTFOLIO<span>.</span></a><nav aria-label="메인 메뉴"><a href="../index.html#about">소개</a><a href="../index.html#projects">프로젝트</a><a href="../index.html#skills">기술</a><a href="../index.html#contact">연락처</a></nav></header>
+<main class="project-detail-page"><div class="detail-container">
+<a class="detail-back" href="../index.html#projects">← 프로젝트 목록으로 돌아가기</a>
+<div class="detail-hero"><div class="detail-hero-copy">
+<p class="eyebrow">PERSONAL PROJECT / 04</p>
+<p class="detail-overline">UNITY 2D · CHARACTER INTERACTION · FAN PROJECT</p>
+<h1 class="trickcal-title">트리컬 리바이브<span class="detail-period">.</span><small>캐릭터 상호작용 팬 프로젝트</small></h1>
+<p class="detail-intro">마우스 입력과 Bone Animation으로<br class="desktop-break"/> 캐릭터의 반응을 구현한 연습</p>
+<p class="detail-muted">표정 변화와 클릭 반응, 볼 꼬집기 등 캐릭터와 직접 상호작용하는 표현을 실험한 개인 학습 프로젝트입니다.</p>
+<div class="detail-tags"><span>Unity 2D</span><span>Sprite</span><span>Bone Animation</span><span>Mouse Interaction</span><span>Live2D 실험</span></div>
+<div class="detail-actions"><a class="btn primary" href="https://youtu.be/DHd_4DPS6-U" target="_blank" rel="noopener noreferrer">프로젝트 영상 ↗</a></div>
+</div><aside class="detail-meta" aria-label="프로젝트 기본 정보">
+<div><span>프로젝트 유형</span><strong>개인 팬 프로젝트</strong></div>
+<div><span>제작 기간</span><strong>약 4개월</strong></div>
+<div><span>제작 환경</span><strong>Unity 2D</strong></div>
+<div><span>제작 목표</span><strong>표정 변경 · 볼 꼬집기</strong></div>
+<div><span>진행 상태</span><strong>초기 목표 구현 후 개발 중단</strong></div>
+</aside></div>
+<figure class="miku-cover-figure"><img src="../assets/projects/trickcal-cover.webp" alt="트리컬 리바이브 팬 프로젝트의 대표 장면" loading="eager"/><figcaption>트리컬 리바이브 팬 프로젝트 대표 이미지</figcaption></figure>
+</div>
+<div class="detail-section-nav-wrap"><nav class="detail-section-nav detail-container" aria-label="상세 페이지 목차">
+<a href="#overview">01 소개</a><a href="#goals">02 제작 목표</a><a href="#features">03 구현 기능</a><a href="#engineering">04 시행착오</a><a href="#review">05 후기</a><a href="#more">06 영상</a></nav></div>
+<div class="detail-container detail-content">
+<section class="detail-section" id="overview"><div class="detail-section-label"><span>01 / OVERVIEW</span><h2>프로젝트 소개</h2></div>
+<div class="detail-section-body"><p class="detail-lead">게임 속 캐릭터와 상호작용하는<br/> 작은 아이디어에서 시작한 실험.</p>
+<p>트리컬 리바이브 팬 프로젝트는 원작 게임과 공식 방송에서 영감을 받아, Unity로 캐릭터의 다양한 반응을 구현해 보기 위해 시작한 개인 학습 작업입니다. 핵심 목표는 캐릭터의 표정을 바꾸고 마우스로 볼을 꼬집는 상호작용을 만드는 것이었습니다.</p>
+<p>초기 목표였던 기능을 구현한 이후 음악 변경과 Live2D 등 다른 아이디어도 시도했지만, 최종 목표를 정하지 않고 기능을 추가하다 보니 프로젝트의 방향이 흐려져 개발을 중단했습니다.</p>
+<div class="detail-note"><span class="detail-note-icon">✦</span><div><strong>비상업 개인 팬 프로젝트</strong><p>원작을 참고한 학습 작업이며, 공식 작품 또는 독자적인 원작 게임으로 소개하지 않습니다.</p></div></div></div></section>
+<section class="detail-section" id="goals"><div class="detail-section-label"><span>02 / GOALS</span><h2>제작 목표와 담당 작업</h2></div>
+<div class="detail-section-body"><div class="detail-role-grid">
+<div class="detail-mini-card"><span>01</span><h3>표정 제어</h3><p>숫자 패드로 캐릭터의 표정을 전환하는 기능 구현</p></div>
+<div class="detail-mini-card"><span>02</span><h3>클릭 반응</h3><p>머리와 볼을 클릭했을 때 서로 다른 애니메이션 재생</p></div>
+<div class="detail-mini-card"><span>03</span><h3>볼 꼬집기</h3><p>Bone Animation과 마우스 위치 추적을 조합한 상호작용</p></div>
+<div class="detail-mini-card"><span>04</span><h3>추가 실험</h3><p>음악 변경과 Live2D 활용 등 여러 기능 시도</p></div>
+</div></div></section>
+<section class="detail-section" id="features"><div class="detail-section-label"><span>03 / FEATURES</span><h2>주요 구현 및 실험 기능</h2></div>
+<div class="detail-section-body"><p>실제로 구현한 핵심 기능을 중심으로 정리했습니다. 이미지가 있는 항목만 나중에 실제 프로젝트 화면으로 교체하고, 나머지는 기술 설명 위주로 유지할 수 있습니다.</p><div class="detail-feature-list"><article class="detail-feature"><span class="detail-feature-number">01</span><div>
+<h3>표정 변경 시스템</h3><p>숫자 패드 입력에 따라 캐릭터의 표정이 바뀌도록 구성했습니다. 준비한 표정 이미지와 애니메이션을 입력에 연결하며 캐릭터의 반응을 구현했습니다.</p><div class="detail-feature-tags"><span>Unity 2D</span><span>Input</span><span>Sprite</span></div><figure class="miku-process-image"><img src="../assets/projects/trickcal-expression.webp" alt="표정 변경 시스템이 적용된 캐릭터 장면" loading="lazy"/><figcaption>숫자 패드 입력에 따라 캐릭터 표정을 바꾸는 시스템</figcaption></figure></div></article><article class="detail-feature"><span class="detail-feature-number">02</span><div>
+<h3>마우스 클릭 상호작용</h3><p>캐릭터의 머리와 볼을 클릭하면 각각 준비된 애니메이션이 실행되도록 만들었습니다. 클릭 위치에 따라 다른 반응을 보여주는 캐릭터 상호작용을 연습했습니다.</p><div class="detail-feature-tags"><span>Mouse Input</span><span>Interaction</span><span>Animation</span></div><figure class="miku-process-image"><img src="../assets/projects/trickcal-click.webp" alt="마우스 클릭 상호작용이 적용된 캐릭터 장면" loading="lazy"/><figcaption>마우스 클릭 위치에 따라 다른 반응을 보여주는 상호작용</figcaption></figure></div></article><article class="detail-feature"><span class="detail-feature-number">03</span><div>
+<h3>Bone Animation 기반 볼 꼬집기</h3><p>볼을 마우스로 당기는 표현을 위해 해당 부위를 일반 애니메이션 제어에서 분리하고, 마우스 위치를 따라 움직이게 구성했습니다. 이 프로젝트의 초기 목표였던 기능입니다.</p><div class="detail-feature-tags"><span>Bone Animation</span><span>Mouse Tracking</span><span>2D Rigging</span></div><div class="trickcal-feature-placeholder" role="img" aria-label="Bone Animation 기반 볼 꼬집기 이미지 추가 예정"><span class="trickcal-image-symbol" aria-hidden="true">▧</span><strong>이미지 추가 예정</strong><span>볼 꼬집기 작동 장면</span></div></div></article><article class="detail-feature"><span class="detail-feature-number">04</span><div>
+<h3>추가 기능 실험</h3><p>음악 변경 기능과 Live2D 활용 등 여러 표현 방식을 실험했습니다. 다만 볼 꼬집기라는 초기 목표를 구현한 뒤 명확한 후속 목표 없이 기능을 늘려가면서 프로젝트를 중단했습니다.</p><div class="detail-feature-tags"><span>Audio</span><span>Live2D</span><span>Prototype</span></div></div></article></div></div></section>
+<section class="detail-section" id="engineering"><div class="detail-section-label"><span>04 / CHALLENGES</span><h2>개발 과정의 시행착오</h2></div>
+<div class="detail-section-body"><div class="case-stack">
+<article class="case-card"><div class="case-head"><span>01</span><h3>Bone Animation과 마우스 추적 결합</h3></div><div class="case-info"><div><span>목표</span><p>마우스로 캐릭터의 볼을 잡아당기는 듯한 움직임을 표현하고 싶었습니다.</p></div><div><span>시도</span><p>볼에 해당하는 부분을 기존 Animation 제어에서 제외하고 마우스 좌표에 따라 움직이도록 구성했습니다.</p></div><div><span>결과</span><p>처음 목표로 했던 볼 꼬집기 상호작용을 구현했습니다.</p></div></div></article>
+<article class="case-card"><div class="case-head"><span>02</span><h3>초기 목표 이후 개발 방향 부재</h3></div><div class="case-info"><div><span>문제</span><p>표정 변화와 볼 꼬집기라는 목표를 달성한 뒤 다음 단계의 명확한 목표가 없었습니다.</p></div><div><span>결과</span><p>기능을 계속 추가하면서 프로젝트의 목적이 흐려졌고 결국 개발을 중단했습니다.</p></div><div><span>배운 점</span><p>작은 기능의 완성뿐 아니라 프로젝트의 전체 목표와 종료 기준을 먼저 정해야 한다는 점을 경험했습니다.</p></div></div></article>
+</div></div></section>
+<section class="detail-section" id="review"><div class="detail-section-label"><span>05 / REFLECTION</span><h2>개발 후기</h2></div>
+<div class="detail-section-body"><p class="detail-lead">아이디어를 구현하는 즐거움과<br/> 목표를 정하는 일의 중요성.</p>
+<p>트리컬 리바이브를 참고한 이 프로젝트는 캐릭터의 표정 변화와 볼을 꼬집는 상호작용을 직접 만들어 보고 싶다는 생각에서 시작했습니다. 숫자 패드 입력에 맞춰 표정을 변경하고, 머리나 볼을 클릭했을 때 각각 다른 애니메이션이 실행되도록 구현했습니다.</p>
+<p>특히 볼 꼬집기 기능을 구현하면서 Bone Animation으로 움직이는 요소 중 일부를 따로 분리해 마우스 위치에 반응하도록 만들었습니다. 처음 생각한 기능을 실제 상호작용으로 완성했다는 점이 가장 의미 있었습니다.</p>
+<p>반면 초기 목표를 이룬 뒤에는 다음에 무엇을 완성할지 결정하지 못했습니다. 새로운 아이디어를 떠올릴 때마다 기능을 늘리는 방식으로 진행해 전체 프로젝트를 정리하지 못하고 중단했습니다. 이 경험을 통해 만들고 싶은 기능뿐 아니라 최종 결과물의 범위와 방향을 명확히 정하는 일이 중요하다는 점을 배웠습니다.</p></div></section>
+<section class="detail-section" id="more"><div class="detail-section-label"><span>06 / VIDEO</span><h2>프로젝트 영상</h2></div>
+<div class="detail-section-body"><div class="detail-links"><a href="https://youtu.be/DHd_4DPS6-U" target="_blank" rel="noopener noreferrer"><span><strong>YouTube 영상</strong><small>Unity 2D 캐릭터 상호작용 연습</small></span><span aria-hidden="true">↗</span></a></div>
+<a class="detail-end-link" href="../index.html#projects">← 프로젝트 목록으로 돌아가기</a></div></section>
+</div></main><footer class="footer"><span>Game Developer · Portfolio</span><span>Trickcal Fan Project · Personal</span></footer>
+</body></html>

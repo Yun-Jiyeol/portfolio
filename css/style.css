@@ -142,3 +142,51 @@
 .textrpg-cover-image img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;margin:24px auto;object-fit:contain}
 .textrpg-cover-image figcaption{padding:12px 18px;background:#111a28;color:#a8bad0;font-size:.82rem}
 @media(max-width:750px){.textrpg-cover-image{margin-bottom:36px}}
+
+/* v27: Muse Dash personal learning project */
+.muse-title{font-size:clamp(3.1rem,7vw,6.5rem)!important;overflow-wrap:anywhere}
+.muse-title small{display:block;font-size:.34em;letter-spacing:-.02em;color:#bdd0e5;margin-top:13px;font-weight:700}
+.muse-cover-placeholder,.muse-image-placeholder{border:1px dashed #48627f;border-radius:15px;background:linear-gradient(135deg,#17263a,#101621);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:9px;padding:28px}
+.muse-cover-placeholder{margin:18px 0 56px;min-height:clamp(240px,35vw,425px)}
+.muse-image-placeholder{margin:23px 0 5px;min-height:180px}
+.muse-placeholder-symbol{font-size:2.9rem;color:#89a9cb;line-height:1}
+.muse-cover-placeholder strong,.muse-image-placeholder strong{color:#cfdfef;font-size:1.03rem}
+.muse-cover-placeholder>span:last-child,.muse-image-placeholder>span:last-child{color:#92a8c0;font-size:.84rem}
+@media(max-width:750px){.muse-cover-placeholder{margin-bottom:36px}}
+@media(max-width:470px){.muse-title{font-size:3.1rem!important}.muse-image-placeholder{min-height:140px}}
+
+/* v28: Muse Dash original screenshots */
+.muse-cover-image{margin:18px 0 56px;overflow:hidden;border-radius:16px;border:1px solid #36465c;background:#101621}
+.muse-cover-image img{display:block;width:100%;height:auto;object-fit:contain;max-height:520px}
+.muse-cover-image figcaption{padding:12px 18px;font-size:.8rem;color:#9bb0c7;text-align:center}
+.muse-feature-image{margin:23px 0 5px;padding:12px;border-radius:14px;border:1px solid #34465c;background:#121b2a;text-align:center}
+.muse-feature-image img{display:block;max-width:100%;height:auto;max-height:480px;object-fit:contain;margin:0 auto;border-radius:9px}
+.muse-feature-image figcaption{font-size:.8rem;color:#9bb0c7;padding:12px 0 2px}
+@media(max-width:750px){.muse-cover-image{margin-bottom:36px}.muse-feature-image{padding:8px}}
+
+/* v29: Miku animation learning project */
+.miku-title{font-size:clamp(2.4rem,5.4vw,5.5rem)!important;overflow-wrap:anywhere;word-break:keep-all}
+@media(max-width:470px){.miku-title{font-size:2.4rem!important}}
+
+/* v31: Miku original frame as cover; no unavailable development images */
+.miku-cover-figure{margin:20px 0 56px;text-align:center}
+.miku-cover-figure img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;border-radius:16px;background:#f8f8f8}
+.miku-cover-figure figcaption{margin-top:12px;color:#90a1b7;font-size:.83rem}
+
+/* v32: Miku animation process images */
+.miku-process-image{margin:22px 0 8px;display:flex;flex-direction:column;align-items:center;gap:9px}
+.miku-process-image img{display:block;width:100%;height:auto;max-width:850px;object-fit:contain;border-radius:12px;border:1px solid rgba(148,163,184,.20)}
+.miku-process-image.miku-process-narrow img{max-width:450px}
+.miku-process-image figcaption{font-size:.82rem;color:#9bacc2;text-align:center}
+
+/* v33: Trickcal personal interaction project */
+.trickcal-title{font-size:clamp(2.55rem,5.6vw,5.8rem)!important;overflow-wrap:anywhere;word-break:keep-all}
+.trickcal-title small{display:block;margin-top:12px;font-size:.35em;font-weight:700;letter-spacing:-.03em;color:#b8cee8}
+.trickcal-cover-placeholder,.trickcal-feature-placeholder{border:1px dashed #486582;border-radius:15px;background:linear-gradient(140deg,#18283e,#101824);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;text-align:center;padding:28px}
+.trickcal-cover-placeholder{min-height:clamp(245px,34vw,420px);margin:20px 0 54px}
+.trickcal-feature-placeholder{min-height:190px;margin:22px 0 5px}
+.trickcal-image-symbol{font-size:3rem;line-height:1;color:#80a1be}
+.trickcal-cover-placeholder strong,.trickcal-feature-placeholder strong{font-size:1.02rem;color:#c9dbee}
+.trickcal-cover-placeholder>span:last-child,.trickcal-feature-placeholder>span:last-child{font-size:.85rem;color:#91abc5}
+@media(max-width:750px){.trickcal-cover-placeholder{margin-bottom:36px}.trickcal-feature-placeholder{min-height:155px}}
+@media(max-width:470px){.trickcal-title{font-size:2.45rem!important}}

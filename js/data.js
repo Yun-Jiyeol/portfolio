@@ -16,6 +16,39 @@ const portfolioData = {
       demo: ""
     },
     {
+      title: "Muse Dash 팬게임",
+      group: "personal",
+      category: "개인 학습 프로젝트 · UNITY 2D",
+      description: "2라인 리듬 게임의 클릭·홀드 노트와 캐릭터 애니메이션을 실험한 개인 팬 프로젝트입니다. 학습 중 난이도 조절 문제로 개발을 중단했습니다.",
+      tags: ["Unity", "C#", "Rhythm Game", "Sprite", "Bone Animation"],
+      image: "assets/projects/muse-dash-cover.webp",
+      page: "projects/muse-dash.html",
+      github: "",
+      demo: "https://youtu.be/h6kORn6_KSU"
+    },
+    {
+      title: "Anamanaguchi – Miku 팬 애니메이션",
+      group: "personal",
+      category: "개인 애니메이션 연습 · UNITY 2D",
+      description: "Unity로 그림·Sprite·Bone Animation과 영상 연출을 연습해 완성한 개인 팬 애니메이션입니다. 게임이 아닌 영상 제작 프로젝트입니다.",
+      tags: ["Unity", "2D Animation", "Sprite", "Bone Animation"],
+      image: "assets/projects/miku-cover.webp",
+      page: "projects/miku-animation.html",
+      github: "",
+      demo: "https://youtu.be/SPSjxLUbSBY"
+    },
+    {
+      title: "트리컬 리바이브 팬 프로젝트",
+      group: "personal",
+      category: "개인 학습 프로젝트 · UNITY 2D",
+      description: "캐릭터 표정 전환과 마우스 클릭 반응, Bone Animation을 활용한 볼 꼬집기 상호작용을 구현한 팬 프로젝트입니다.",
+      tags: ["Unity", "2D Animation", "Bone Animation", "Interaction", "Live2D"],
+      image: "assets/projects/trickcal-cover.webp",
+      page: "projects/trickcal.html",
+      github: "",
+      demo: "https://youtu.be/DHd_4DPS6-U"
+    },
+    {
       title: "Farmfluencer · 팜플루언서",
       group: "team",
       category: "5인 팀 프로젝트 · UNITY 2D",
