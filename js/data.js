@@ -1,8 +1,9 @@
 // 이 파일의 값만 바꾸면 프로젝트, 기술, 연락처가 페이지에 반영됩니다.
 const portfolioData = {
   name: "Game Developer",
-  github: "", // 예: "https://github.com/your-id"
-  email: "",  // 예: "hello@example.com"
+  github: "https://github.com/Yun-Jiyeol",
+  email: "yir0612@gmail.com",
+  phone: "010-2015-6316",
   projects: [
     {
       title: "NewWorld",
@@ -16,18 +17,18 @@ const portfolioData = {
       demo: ""
     },
     {
-      title: "Muse Dash 팬게임",
+      title: "OneGame Keyboard",
       group: "personal",
-      category: "개인 학습 프로젝트 · UNITY 2D",
-      description: "2라인 리듬 게임의 클릭·홀드 노트와 캐릭터 애니메이션을 실험한 개인 팬 프로젝트입니다. 학습 중 난이도 조절 문제로 개발을 중단했습니다.",
-      tags: ["Unity", "C#", "Rhythm Game", "Sprite", "Bone Animation"],
-      image: "assets/projects/muse-dash-cover.webp",
-      page: "projects/muse-dash.html",
+      category: "개인 웹게임 프로젝트 · HTML / CSS / JAVASCRIPT",
+      description: "5×5 키보드 ASMR 게임. 십자가 범위 입력과 스택 점수 규칙, 키캡 재질·타건음, 개인·세계 기록을 구현한 브라우저 미니게임입니다.",
+      tags: ["HTML", "CSS", "JavaScript", "AI 활용 개발", "Cloudflare Pages"],
+      image: "assets/projects/keyboard-cover.webp",
+      page: "projects/onegame-keyboard.html",
       github: "",
-      demo: "https://youtu.be/h6kORn6_KSU"
+      demo: "https://onegame-five.pages.dev"
     },
     {
-      title: "Anamanaguchi – Miku 팬 애니메이션",
+      title: "팬 애니메이션 : Anamanaguchi - Miku",
       group: "personal",
       category: "개인 애니메이션 연습 · UNITY 2D",
       description: "Unity로 그림·Sprite·Bone Animation과 영상 연출을 연습해 완성한 개인 팬 애니메이션입니다. 게임이 아닌 영상 제작 프로젝트입니다.",
@@ -38,7 +39,18 @@ const portfolioData = {
       demo: "https://youtu.be/SPSjxLUbSBY"
     },
     {
-      title: "트리컬 리바이브 팬 프로젝트",
+      title: "팬 게임 : Chzzk 연동 채팅 RPG",
+      group: "personal",
+      category: "개인 개발 · 방송 플랫폼 연동 도구",
+      description: "치지직의 채팅·후원 이벤트를 Node.js에서 수신하고 WebSocket·JSON으로 Unity에 전달하는 실시간 방송 연동 시스템입니다.",
+      tags: ["Unity", "C#", "Node.js", "OAuth", "Socket.IO", "WebSocket"],
+      image: "assets/projects/chzzk-cover.webp",
+      page: "projects/chzzk-unity.html",
+      github: "",
+      demo: ""
+    },
+    {
+      title: "팬 프로그램 : 트리컬 리바이브",
       group: "personal",
       category: "개인 학습 프로젝트 · UNITY 2D",
       description: "캐릭터 표정 전환과 마우스 클릭 반응, Bone Animation을 활용한 볼 꼬집기 상호작용을 구현한 팬 프로젝트입니다.",
@@ -47,6 +59,17 @@ const portfolioData = {
       page: "projects/trickcal.html",
       github: "",
       demo: "https://youtu.be/DHd_4DPS6-U"
+    },
+    {
+      title: "팬 게임 : Muse Dash",
+      group: "personal",
+      category: "개인 학습 프로젝트 · UNITY 2D",
+      description: "2라인 리듬 게임의 클릭·홀드 노트와 캐릭터 애니메이션을 실험한 개인 팬 프로젝트입니다. 학습 중 난이도 조절 문제로 개발을 중단했습니다.",
+      tags: ["Unity", "C#", "Rhythm Game", "Sprite", "Bone Animation"],
+      image: "assets/projects/muse-dash-cover.webp",
+      page: "projects/muse-dash.html",
+      github: "",
+      demo: "https://youtu.be/h6kORn6_KSU"
     },
     {
       title: "Farmfluencer · 팜플루언서",
@@ -152,9 +175,13 @@ const portfolioData = {
       title: "Server & Web", icon: "🌐",
       detail: "Node.js · OAuth · API · HTML / CSS / JavaScript",
       points: [
-        "Node.js를 활용한 치지직 API 연동용 OAuth 로컬 서버 구현",
-        "Unity와 외부 로컬 서버 간 데이터 연동 경험",
-        "HTML·CSS·JavaScript 기반 웹 미니게임 개발 및 학습"
+        "Node.js·Express를 활용한 치지직 API OAuth 인증 및 세션 연결 구조 구현",
+        "Socket.IO를 이용한 채팅·후원 이벤트 구독 및 수신 처리",
+        "WebSocket·JSON을 통한 Node.js → Unity(C#) 실시간 데이터 전달 및 테스트",
+        "HTML·CSS·JavaScript 기반 웹 미니게임 개발 및 학습",
+        "5×5 키보드 게임의 Pointer·Touch 입력과 턴·점수 시스템 구현",
+        "Web Audio와 localStorage를 활용한 사운드·설정·기록 관리",
+        "Cloudflare Pages 배포 및 온라인 세계 기록 API 연동"
       ]
     },
     {

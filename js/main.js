@@ -58,9 +58,21 @@ for (const skill of data.skills) {
   card.append(content);
   skillsGrid.append(card);
 }
-if (data.github) {
-  contactLinks.append(link('GitHub ↗', data.github));
+// Contact: each item is a single accessible, clickable card.
+const contactItems = [
+  { label: 'EMAIL', value: data.email, href: data.email ? `mailto:${data.email}` : '', icon: '✉' },
+  { label: '전화번호', value: data.phone, href: data.phone ? `tel:${data.phone.replace(/[^+\d]/g, '')}` : '', icon: '☎' },
+  { label: 'GITHUB', value: data.github ? data.github.replace(/^https?:\/\//i, '') : '', href: data.github, icon: '⌘' }
+];
+for (const item of contactItems) {
+  if (!item.value) continue;
+  const card = link(item.value, item.href);
+  card.className = 'contact-card';
+  card.textContent = '';
+  card.append(el('span', 'contact-card-icon', item.icon));
+  const info = el('span', 'contact-card-info');
+  info.append(el('span', 'contact-card-label', item.label), el('span', 'contact-card-value', item.value));
+  card.append(info, el('span', 'contact-card-arrow', '↗'));
+  contactLinks.append(card);
 }
-if (data.email) contactLinks.append(link(`Email · ${data.email}`, `mailto:${data.email}`));
-if (!data.email && !data.github) contactLinks.append(el('span', 'muted', 'js/data.js에 GitHub 주소와 이메일을 입력하세요.'));
 document.getElementById('footer-name').textContent = `${data.name} · Portfolio`;
